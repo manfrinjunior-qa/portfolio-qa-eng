@@ -19,7 +19,7 @@ A página tem o mesmo conteúdo e as mesmas âncoras nos dois temas; só a apres
 | # | Seção | Âncora | Conteúdo | Escuro | Claro |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Cabeçalho | — | Nome, menu, tema e idioma; fixo no topo, com menu recolhido abaixo de 1040 px | Mono | Manrope |
-| 2 | Hero | #inicio | Cargo, título, resumo, “Ver projetos”, “Entrar em contato” e as 5 etapas da qualidade | Etapas como pipeline vertical | Título grande e etapas numeradas em colunas |
+| 2 | Hero | #inicio | Cargo, título, resumo, “Ver projetos”, “Entrar em contato” e o cartão “pipeline · como eu trabalho” com as 5 etapas (descrição e ferramenta de cada uma) | Pipeline vertical ao lado do título | Título com “a confiança.” em azul, botões à direita e pipeline horizontal com checks verdes |
 | 3 | Sobre mim | #sobre | Texto, foto, certificações, currículo e 4 números | Números após divisória fina | Primeiro parágrafo em destaque |
 | 4 | Stack tecnológica | #habilidades | 8 categorias: rótulo com fio à esquerda e itens em cápsulas | Cápsulas em mono | Cápsulas em Inter |
 | 5 | Projetos | #projetos | Texto que apresenta os projetos como iniciativas independentes; os 3 primeiros projetos da lista em cards (imagem, situação, tipo, resumo, link do site) e “Ver todos os projetos” | Painéis | Folhas brancas com sombra leve |
