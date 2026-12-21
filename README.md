@@ -1,6 +1,6 @@
 # Portfólio QA Sênior: pacote de execução
 
-Site com página principal e página de projetos, em dois temas: escuro (estilo terminal) e claro (profissional), alternados por um botão no menu.
+Site com página principal e página de projetos, em dois temas: escuro (estilo terminal) e claro (profissional), alternados por um seletor ao lado do PT/EN no cabeçalho.
 
 ## Conteúdo
 

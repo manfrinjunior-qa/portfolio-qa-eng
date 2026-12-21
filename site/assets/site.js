@@ -2,12 +2,13 @@
 (function(){
   var root=document.documentElement,still=matchMedia("(prefers-reduced-motion: reduce)"),
       sys=matchMedia("(prefers-color-scheme: light)"),buttons=document.querySelectorAll("[data-set]"),
-      bar=document.querySelector("meta[name=theme-color]");
+      bar=document.querySelector("meta[name=theme-color]"),toggle=document.querySelector(".theme-btn");
   function paint(){
     var m=root.dataset.mode;
     root.dataset.theme=m==="system"?(sys.matches?"light":"dark"):m;
     bar.content=getComputedStyle(root).getPropertyValue("--background").trim();
     buttons.forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.set===m))});
+    toggle.setAttribute("aria-pressed",String(root.dataset.theme==="dark"));
   }
   function change(){document.startViewTransition&&!still.matches?document.startViewTransition(paint):paint()}
   buttons.forEach(function(b){b.addEventListener("click",function(){
@@ -17,6 +18,13 @@
   })});
   sys.addEventListener("change",function(){if(root.dataset.mode==="system")change()});
   paint();
+  /* Celular: o botão de ícone alterna entre escuro e claro */
+  toggle.addEventListener("click",function(){
+    var m=root.dataset.theme==="dark"?"light":"dark";
+    root.dataset.mode=m;
+    try{localStorage.setItem("theme",m)}catch(e){}
+    change();
+  });
 })();
 
 /* Projetos: monta os cards e o artigo a partir de assets/projetos.js.
