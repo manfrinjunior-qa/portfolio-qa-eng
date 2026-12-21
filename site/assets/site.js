@@ -11,20 +11,16 @@
     toggle.setAttribute("aria-pressed",String(root.dataset.theme==="dark"));
   }
   function change(){document.startViewTransition&&!still.matches?document.startViewTransition(paint):paint()}
-  buttons.forEach(function(b){b.addEventListener("click",function(){
-    root.dataset.mode=b.dataset.set;
-    try{localStorage.setItem("theme",b.dataset.set)}catch(e){}
-    change();
-  })});
-  sys.addEventListener("change",function(){if(root.dataset.mode==="system")change()});
-  paint();
-  /* Celular: o botão de ícone alterna entre escuro e claro */
-  toggle.addEventListener("click",function(){
-    var m=root.dataset.theme==="dark"?"light":"dark";
+  function choose(m){
     root.dataset.mode=m;
     try{localStorage.setItem("theme",m)}catch(e){}
     change();
-  });
+  }
+  buttons.forEach(function(b){b.addEventListener("click",function(){choose(b.dataset.set)})});
+  /* Celular: o botão de ícone alterna entre escuro e claro */
+  toggle.addEventListener("click",function(){choose(root.dataset.theme==="dark"?"light":"dark")});
+  sys.addEventListener("change",function(){if(root.dataset.mode==="system")change()});
+  paint();
 })();
 
 /* Projetos: monta os cards e o artigo a partir de assets/projetos.js.
