@@ -49,7 +49,7 @@ h2{font-size:clamp(26px,4vw,34px);line-height:1.15}
 .panel-nav.open{display:grid;gap:12px}
 .panel-nav nav{display:grid}
 .panel-nav nav a{display:flex;align-items:center;min-height:48px;color:var(--text-2);transition:color .15s}
-.panel-nav nav a{gap:16px;font-size:17px}
+.panel-nav nav a{gap:14px}
 .nav-ico{color:var(--text-2)}
 .panel-nav nav a[aria-current] .nav-ico{color:var(--primary)}
 .panel-nav nav a:hover,.panel-nav nav a[aria-current]{color:var(--text)}
@@ -282,6 +282,19 @@ dt,.when{color:var(--text-2);font-size:15px}
 }
 /* a partir daqui o e-mail cabe em uma linha */
 @media (min-width:1180px){.links{grid-template-columns:repeat(3,auto)}}
+/* Celular e tablet: nome em fonte de texto (a mono quebra em 3 linhas) e menu como cartão flutuante sob o botão */
+@media (max-width:1039px){
+  [data-theme=dark] .brand{font-family:Manrope,system-ui,sans-serif}
+  .top .panel-nav{left:auto;right:20px;top:calc(100% + 8px);width:min(260px,calc(100vw - 40px));padding:8px;background:var(--surface);border:1px solid var(--border);border-radius:max(var(--radius),8px);box-shadow:0 18px 40px -12px #0000008c,0 2px 8px #0000001f}
+  .top .panel-nav.open{animation:drop .16s ease-out}
+  .panel-nav nav{gap:2px}
+  .panel-nav nav a{padding:0 12px;border-radius:6px;font-size:16px}
+  .panel-nav nav a:hover{background:var(--surface-2)}
+  .panel-nav nav a[aria-current]{color:var(--primary);font-weight:600}
+}
+@media (min-width:700px) and (max-width:1039px){.top .panel-nav{right:40px}}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.top .panel-nav.open{animation:none}}
 @media (min-width:1040px){
   section{padding-block:var(--section)}
   .top .wrap{gap:20px}
