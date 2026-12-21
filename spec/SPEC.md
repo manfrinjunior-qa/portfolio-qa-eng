@@ -57,7 +57,7 @@ Largura máxima de 1240 px, com margem lateral de 40 px (20 px abaixo de 700 px)
 | RF-02 | Um seletor no cabeçalho, ao lado do PT/EN, oferece escuro, claro e sistema; abaixo de 1040 px, um botão só de ícone (sol no escuro, lua no claro) alterna direto entre escuro e claro. |
 | RF-03 | A escolha troca a página inteira sem recarregar e fica salva no navegador. No modo sistema, a página acompanha o tema do aparelho. |
 | RF-04 | Cada botão do seletor tem aria-label no idioma atual, e o ativo tem aria-pressed="true". |
-| RF-05 | Os links do menu rolam até a seção, e o menu indica a seção atual. |
+| RF-05 | Os links do menu rolam até a seção, e o menu indica a seção atual. Abaixo de 1040 px, cada link do menu tem um ícone à esquerda. |
 | RF-06 | “Baixar currículo” baixa o PDF e “Abrir PDF” o abre em nova aba, no idioma atual. |
 | RF-07 | O botão de e-mail copia o endereço e confirma com “E-mail copiado”; LinkedIn e GitHub abrem em nova aba. |
 | RF-08 | Cada projeto publicado tem link para o seu site, em nova aba. |

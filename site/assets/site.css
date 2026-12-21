@@ -49,6 +49,9 @@ h2{font-size:clamp(26px,4vw,34px);line-height:1.15}
 .panel-nav.open{display:grid;gap:12px}
 .panel-nav nav{display:grid}
 .panel-nav nav a{display:flex;align-items:center;min-height:48px;color:var(--text-2);transition:color .15s}
+.panel-nav nav a{gap:16px;font-size:17px}
+.nav-ico{color:var(--text-2)}
+.panel-nav nav a[aria-current] .nav-ico{color:var(--primary)}
 .panel-nav nav a:hover,.panel-nav nav a[aria-current]{color:var(--text)}
 .menu-btn,.langs button,.modes button{width:44px;height:44px;padding:0;display:grid;place-items:center;border:0;background:none;color:var(--text-2);cursor:pointer}
 .menu-btn{color:var(--text)}
@@ -289,6 +292,8 @@ dt,.when{color:var(--text-2);font-size:15px}
   .modes{display:flex}
   .panel-nav,.panel-nav.open{display:flex;align-items:center;gap:20px;position:static;padding:0;border:0;box-shadow:none}
   .panel-nav nav{display:flex;gap:24px;font-size:15px}
+  .panel-nav nav a{font-size:15px}
+  .nav-ico{display:none}
   .panel-nav nav a{min-height:44px;min-width:44px;white-space:nowrap;justify-content:center;border-block:2px solid transparent}
   .panel-nav nav a[aria-current]{border-bottom-color:var(--primary)}
   .contact-in{gap:40px}
